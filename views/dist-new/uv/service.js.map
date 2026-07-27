@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["service.js"],
+  "sourcesContent": ["importScripts('/network/networking.bundle.js');\r\nimportScripts('/network/networking.config.js');\r\nimportScripts(self['u(.!10z90mj1(X4iA!2B11'].sw || '/network/networking.sw.js');\r\n\r\nconst uv = new UVServiceWorker();\r\n\r\nself.addEventListener('fetch', (event) => {\r\n  event.respondWith(\r\n    (async () => {\r\n      if (uv.route(event)) return await uv.fetch(event);\r\n\r\n      return await fetch(event.request);\r\n    })()\r\n  );\r\n});\r\n"],
+  "mappings": "MAAA,cAAc,+BAA+B,EAC7C,cAAc,+BAA+B,EAC7C,cAAc,KAAK,wBAAwB,EAAE,IAAM,2BAA2B,EAE9E,IAAMA,EAAK,IAAI,gBAEf,KAAK,iBAAiB,QAAUC,GAAU,CACxCA,EAAM,aACH,SACKD,EAAG,MAAMC,CAAK,EAAU,MAAMD,EAAG,MAAMC,CAAK,EAEzC,MAAM,MAAMA,EAAM,OAAO,GAC/B,CACL,CACF,CAAC",
+  "names": ["uv", "event"]
+}

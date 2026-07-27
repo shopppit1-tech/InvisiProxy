@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["networking.config.js"],
+  "sourcesContent": ["// This file overwrites the stock UV config.js\r\n\r\nself['u(.!10z90mj1(X4iA!2B11'] = {\r\n  prefix: '/network/service/',\r\n  encodeUrl: Ultraviolet.codec.xor.encode,\r\n  decodeUrl: Ultraviolet.codec.xor.decode,\r\n  handler: '/network/networking.handler.js',\r\n  client: '/network/networking.client.js',\r\n  bundle: '/network/networking.bundle.js',\r\n  config: '/network/networking.config.js',\r\n  sw: '/network/networking.sw.js',\r\n};\r\n"],
+  "mappings": "MAEA,KAAK,wBAAwB,EAAI,CAC/B,OAAQ,oBACR,UAAW,YAAY,MAAM,IAAI,OACjC,UAAW,YAAY,MAAM,IAAI,OACjC,QAAS,iCACT,OAAQ,gCACR,OAAQ,gCACR,OAAQ,gCACR,GAAI,2BACN",
+  "names": []
+}
